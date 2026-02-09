@@ -1,5 +1,5 @@
 {
-  "name": "tpm_be_miniproject2_shanesutjipto_kelompok12",
+  "name": "shanesutjipto_techchallenge_crud_02",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -7,6 +7,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js",
     "dev": "nodemon index.js"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
   },
   "keywords": [],
   "author": "",
